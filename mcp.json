@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "orders-server": {
+      "command": "/Users/macworld/Desktop/MCP/venv/bin/python",
+      "args": ["mcp_server/server.py"],
+      "cwd": "/Users/macworld/Desktop/MCP"
+    }
+  }
+}
